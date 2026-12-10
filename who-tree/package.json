@@ -1,6 +1,6 @@
 {
-    "name": "postlights-challenge",
-    "version": "1.0.0",
+    "name": "who-tree",
+    "version": "0.1.0",
     "description": "",
     "main": "index.js",
     "dependencies": {
