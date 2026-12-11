@@ -1,8 +1,25 @@
 import { render, screen } from '@testing-library/react';
+import axios from 'axios';
 import App from './App';
 
-test('renders learn react link', () => {
+jest.mock('axios', () => {
+  const get = jest.fn();
+  return {
+    __esModule: true,
+    default: { get },
+    get,
+  };
+});
+
+beforeEach(() => {
+  axios.get.mockImplementation((url) => Promise.resolve({
+    data: url.endsWith('/employees')
+      ? { employees: [], employee_count: 0 }
+      : [],
+  }));
+});
+
+test('renders the employee directory', () => {
   render(<App />);
-  const linkElement = screen.getByText(/learn react/i);
-  expect(linkElement).toBeInTheDocument();
+  expect(screen.getByText(/employee directory/i)).toBeInTheDocument();
 });

@@ -4,10 +4,8 @@ import TopBar from "./components/TopBar";
 import AddNewEmployee from "./components/AddNewEmployee";
 
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
-import EmployeeListView from "./components/EmployeeList";
 import HomePage from "./components/HomePage";
 import EmployeeDetailsPage from "./components/EmployeeDetailsPage";
-import { NavigateProvider } from 'react-use-navigate'
 
 const Landing = () => {
   return (

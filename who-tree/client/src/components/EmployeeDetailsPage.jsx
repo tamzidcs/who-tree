@@ -1,6 +1,5 @@
 import axios from "axios";
 import { useState, useEffect } from "react";
-import EmployeeList from "./EmployeeList";
 import { useLocation } from "react-router-dom";
 import { useAlert } from "react-alert";
 
