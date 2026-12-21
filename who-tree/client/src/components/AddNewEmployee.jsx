@@ -3,7 +3,7 @@ import { useAlert } from "react-alert";
 import { useForm } from "react-hook-form";
 import { useNavigate   } from 'react-router-dom';
 
-const axios = require("axios");
+import axios from "axios";
 
 export default function AddNewEmployee() {
   const [firstName, setFirstName] = useState("");
@@ -30,7 +30,7 @@ export default function AddNewEmployee() {
     setValue,
   } = useForm();
 
-  // Add new employee
+  // Add new employeex
   const addNewEmployee = (data, event) => {
     event.preventDefault();
     console.log(departmentId, lastName);

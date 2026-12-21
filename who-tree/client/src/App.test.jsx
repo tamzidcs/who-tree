@@ -1,9 +1,10 @@
 import { render, screen } from '@testing-library/react';
 import axios from 'axios';
+import { beforeEach, expect, test, vi } from 'vitest';
 import App from './App';
 
-jest.mock('axios', () => {
-  const get = jest.fn();
+vi.mock('axios', () => {
+  const get = vi.fn();
   return {
     __esModule: true,
     default: { get },

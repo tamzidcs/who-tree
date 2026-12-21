@@ -5,8 +5,6 @@ import App from './App';
 import reportWebVitals from './reportWebVitals';
 import { transitions, positions, Provider as AlertProvider } from 'react-alert'
 import AlertTemplate from 'react-alert-template-basic'
-import { render } from 'react-dom'
-
 const options = {
   // you can also just use 'bottom center'
   position: positions.BOTTOM_CENTER,
