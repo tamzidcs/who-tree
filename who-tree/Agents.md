@@ -1,6 +1,6 @@
 ## Setup commands
 - Install deps: `npm install`
-- Start dev server: `npm dev`
+- Start dev server: `npm run dev`
 - Run tests: `npm test`
 
 ## Code style
