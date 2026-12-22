@@ -30,7 +30,6 @@ export default function AddNewEmployee() {
     setValue,
   } = useForm();
 
-  // Add new employeex
   const addNewEmployee = (data, event) => {
     event.preventDefault();
     console.log(departmentId, lastName);

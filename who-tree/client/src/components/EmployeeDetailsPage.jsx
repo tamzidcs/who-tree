@@ -134,7 +134,6 @@ export default function EmployeeDetailsPage(props) {
           >
             Edit
           </button>
-            {/* Employee Edit form*/}
           {formVisible ? (
             <form
               style={styles.form}
@@ -215,7 +214,6 @@ export default function EmployeeDetailsPage(props) {
             <div></div>
           )}
 
-          {/*Employee details*/}
           {!formVisible ? (
             <table style={styles.table}>
               <tbody>

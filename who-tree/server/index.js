@@ -13,31 +13,23 @@ const app = express();
 app.use(express.json());
 app.use(cors());
 
-// Get employees
 app.get("/employees", (req, res) => {});
 
-// Get employee by id
 app.get("/employees/:id", (req, res) => {});
 
-// Add an employee
 app.post("/employees", async (req, res) => {});
 
-// Update
 app.put("/employees", async (req, res) => {});
 
-// Delete
 app.delete("/employees", async (req, res) => {});
 
 
 app.post("/departments", (req, res) => {department.create(req,res)});
 
-// Fetch departments
 app.get("/departments", (req, res) => {});
 
-// Fetch jobs
 app.get("/jobs", (req, res) => {});
 
-// Fetch locations
 app.get("/locations", (req, res) => {});
 
 app.listen(PORT, () => {
